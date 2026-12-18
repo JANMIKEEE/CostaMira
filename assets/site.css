@@ -228,3 +228,23 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
 .menu-panel nav a:hover,.menu-panel nav a[aria-current="page"]{color:var(--sea)}
 .menu-panel .btn{margin-top:auto;width:100%}
 @media (prefers-reduced-motion:reduce){.menu-panel,.menu-overlay{transition:none}}
+
+/* ---- phone polish ---- */
+@media (max-width:600px){
+  section{padding:52px 0}
+  .hero .wrap{padding-top:96px;padding-bottom:44px}
+  .hero.short{min-height:0}
+  .cta-row .btn{width:100%}
+  .card{padding:20px}
+  .card .amt{font-size:1.7rem}
+  table.units{font-size:.88rem}
+  table.units th,table.units td{padding:10px 10px;white-space:normal}
+  table.units td.num,table.units td:nth-child(2),table.units th{white-space:nowrap}
+  .tbl-wrap{overflow-x:visible}
+  .map{height:300px}
+  .plans figcaption,.gallery figcaption{font-size:.88rem}
+  footer{padding-bottom:110px}
+}
+.float{transition:opacity .25s ease,transform .25s ease}
+.float.hide{opacity:0;transform:translateY(12px);pointer-events:none}
+form.inq>*{min-width:0}form.inq input,form.inq select,form.inq textarea{width:100%;min-width:0}
