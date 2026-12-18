@@ -161,7 +161,7 @@ footer .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding
 .two>*,.cards>*,.pay>*,.plans>*,.gallery>*{min-width:0}
 .top-right{display:flex;align-items:center;gap:10px}
 @media (max-width:480px){.brand small{display:none}}
-@media (max-width:420px){.top .btn{display:none}}
+@media (max-width:600px){.top .btn{display:none}}
 .cards.two-up{grid-template-columns:repeat(2,1fr)}
 @media (max-width:900px){.cards.two-up{grid-template-columns:1fr}}
 .hero.short{min-height:min(62vh,560px)}
@@ -248,3 +248,21 @@ h3{font-size:1.2rem}h4{font-size:1.05rem}h5{font-size:.95rem}
 .float{transition:opacity .25s ease,transform .25s ease}
 .float.hide{opacity:0;transform:translateY(12px);pointer-events:none}
 form.inq>*{min-width:0}form.inq input,form.inq select,form.inq textarea{width:100%;min-width:0}
+
+/* ---- phone width polish (v2) ---- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  .tbl-wrap{overflow:hidden}
+  table.units{font-size:.84rem}
+  table.units th,table.units td{padding:9px 8px}
+  table.units tr.grp td{font-size:.72rem}
+  .plans,.gallery{grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+  .plans figcaption,.gallery figcaption{padding:8px 10px;font-size:.78rem;line-height:1.3}
+  .gallery img{aspect-ratio:4/3}
+  form.inq .btn{width:100%}
+  .lead{font-size:1rem}
+  h2{font-size:1.55rem}
+  .card h3{font-size:1.25rem}
+  .awards{gap:12px}
+}
