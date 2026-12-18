@@ -12,6 +12,11 @@
     p.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){root.classList.remove('menu-open');p.setAttribute('aria-hidden','true');b.setAttribute('aria-expanded','false');});});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&root.classList.contains('menu-open'))set(false);});
   }
+  var fl=document.querySelector('.float'),hero=document.querySelector('.hero');
+  if(fl&&hero){
+    function chk(){fl.classList.toggle('hide',window.scrollY<hero.offsetHeight-80);}
+    chk();window.addEventListener('scroll',chk,{passive:true});
+  }
   var f=document.getElementById('inq');
   if(f){f.addEventListener('submit',function(e){
     e.preventDefault();
