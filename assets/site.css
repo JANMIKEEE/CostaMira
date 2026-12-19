@@ -283,3 +283,6 @@ nav.links{flex:0 1 auto;min-width:0}
 .btn-gold{background-color:#ffdf5a;border-color:#ffdf5a;color:var(--navy)}
 .btn-gold:hover{background-color:#f2cf3c;border-color:#f2cf3c;color:var(--navy)}
 .hero .tag{background:#ffdf5a;color:var(--navy)}
+
+.form-status{margin:0;font-size:.95rem;color:var(--white)}
+.form-status:empty{display:none}
