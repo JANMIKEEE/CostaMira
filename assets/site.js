@@ -23,6 +23,10 @@
     var text='Hi, I\'m '+f.name.value.trim()+'. I\'m interested in '+f.unit.value+' at Costa Mira Beachtown Mactan.';
     if(f.phone.value.trim())text+=' My number is '+f.phone.value.trim()+'.';
     if(f.msg.value.trim())text+=' '+f.msg.value.trim();
+    if(e.submitter&&e.submitter.value==='email'){
+      window.location.href='mailto:info@propertypaletteph.com?subject='+encodeURIComponent('Costa Mira inquiry: '+f.unit.value)+'&body='+encodeURIComponent(text);
+      return;
+    }
     window.open('https://wa.me/639388694235?text='+encodeURIComponent(text),'_blank','noopener');
   });}
 })();
