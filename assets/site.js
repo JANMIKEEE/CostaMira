@@ -23,6 +23,17 @@
     var text='Hi, I\'m '+f.name.value.trim()+'. I\'m interested in '+f.unit.value+' at Costa Mira Beachtown Mactan.';
     if(f.phone.value.trim())text+=' My number is '+f.phone.value.trim()+'.';
     if(f.msg.value.trim())text+=' '+f.msg.value.trim();
+    if(e.submitter&&e.submitter.value==='email'){
+      var st=f.querySelector('.form-status'),btn=e.submitter;
+      btn.disabled=true;st.textContent='Sending…';
+      fetch('https://formsubmit.co/ajax/info@propertypaletteph.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body:JSON.stringify({_subject:'Costa Mira Inquiry',_template:'table',_captcha:'false',Name:f.name.value.trim(),Mobile:f.phone.value.trim(),'Interested in':f.unit.value,Message:f.msg.value.trim(),Page:location.href})})
+      .then(function(r){return r.json();})
+      .then(function(d){if(d&&(d.success===true||d.success==='true')){st.textContent='Thank you! Your message was sent. We\'ll get back to you soon.';f.reset();}else{throw 0;}})
+      .catch(function(){st.textContent='Sorry, your message didn\'t go through. Please try WhatsApp or email info@propertypaletteph.com.';})
+      .then(function(){btn.disabled=false;});
+      return;
+    }
     window.open('https://wa.me/639388694235?text='+encodeURIComponent(text),'_blank','noopener');
   });}
 })();
