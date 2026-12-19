@@ -278,3 +278,8 @@ nav.links{flex:0 1 auto;min-width:0}
   .brand{font-size:.98rem}
   .menu-btn{width:42px;height:42px}
 }
+
+/* Dec 19: lighter yellow buttons (#ffdf5a), solid colours, navy text for contrast */
+.btn-gold{background-color:#ffdf5a;border-color:#ffdf5a;color:var(--navy)}
+.btn-gold:hover{background-color:#f2cf3c;border-color:#f2cf3c;color:var(--navy)}
+.hero .tag{background:#ffdf5a;color:var(--navy)}
